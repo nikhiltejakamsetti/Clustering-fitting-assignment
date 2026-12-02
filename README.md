@@ -2,9 +2,16 @@
 The E-Commerce Customer Purchasing & Behavioral Analysis project focuses on analysing customer shopping behaviour, purchasing patterns, and preferences using data science and machine learning techniques.
 ## Project Overview
 
-This assignment explores customer data with visualization, curve fitting, and
-K-Means clustering. The analysis is in `clustering.ipynb`.
-
+This project uses data analysis, data visualisation, and machine learning to understand how customers interact with an online shopping platform. It aims to identify valuable customers, discover purchasing patterns, and help businesses improve customer satisfaction and sales.
+The main objectives are:
+1. Analyse customer purchasing behaviour and shopping patterns.
+2. Identify frequently purchased products and popular categories.
+3. Understand customer spending habits.
+4. Segment customers based on purchasing behaviour using clustering algorithms.
+5. Identify factors influencing customer purchasing decisions.
+6. Predict customer purchasing behaviour using machine learning.
+7. Provide business recommendations to improve sales and customer retention.
+   
 ## Data
 
 The notebook generates a reproducible synthetic dataset of 180 customers. It
