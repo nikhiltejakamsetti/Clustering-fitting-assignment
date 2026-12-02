@@ -1,4 +1,4 @@
-# Customer Clustering and Fitting Assignment
+## E-Commerce Customer Purchasing & Behavioral Analysis
 
 ## Overview
 
